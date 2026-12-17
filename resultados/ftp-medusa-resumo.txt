@@ -1,0 +1,8 @@
+Medusa 2.3 — módulo FTP
+Alvo: 192.168.56.1:2121 (container ftp-lab, Docker)
+Usuário de laboratório: labuser
+Resultado observado: ACCOUNT FOUND / SUCCESS
+Senha fictícia criada para o laboratório: LabFtp2026!
+Wordlist: wordlists/senhas-ftp-lab.txt (4 entradas)
+
+Observação: este ataque FTP foi executado no container ftp-lab, separado da VM Metasploitable 2. A VM Metasploitable 2 também teve o serviço FTP 192.168.56.102:21 identificado e validado manualmente, conforme evidência 05 da etapa 02.

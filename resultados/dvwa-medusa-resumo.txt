@@ -1,0 +1,10 @@
+Medusa 2.3 — módulo web-form
+Alvo: 192.168.56.1:8080/vulnerabilities/brute/
+Método HTTP: GET
+Campos: username, password, Login
+Sinal de falha: Username and/or password incorrect.
+Resultado observado: ACCOUNT FOUND / SUCCESS
+Conta de laboratório encontrada: admin
+Senha de laboratório encontrada: password
+
+A captura publicada do resultado oculta o cookie PHPSESSID. Não publique cookies, tokens ou valores de sessão.
